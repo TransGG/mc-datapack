@@ -1,0 +1,17 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:nether_star"
+        },
+        "title": "TransPlace!",
+        "description": "TransPlace-Exclusive Advancements",
+        "background": "textures/block/white_concrete.png",
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "location": {
+            "trigger": "minecraft:location"
+        }
+    }
+}

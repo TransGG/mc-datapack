@@ -1,0 +1,81 @@
+{
+    "parent": "transplace:root",
+    "display": {
+        "icon": {
+            "id": "minecraft:white_banner",
+            "components": {
+                "banner_patterns": [
+                    {
+                        "color": "pink",
+                        "pattern": "minecraft:stripe_left"
+                    },
+                    {
+                        "color": "pink",
+                        "pattern": "minecraft:stripe_right"
+                    },
+                    {
+                        "color": "light_blue",
+                        "pattern": "minecraft:border"
+                    }
+                ]
+            }
+        },
+        "title": "Trans Flag Acquired",
+        "description": "Obtain a trans flag banner"
+    },
+    "criteria": {
+        "banner_left_first": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["minecraft:white_banner"],
+                        "components": {
+                            "banner_patterns": [
+                                {
+                                    "color": "pink",
+                                    "pattern": "minecraft:stripe_left"
+                                },
+                                {
+                                    "color": "pink",
+                                    "pattern": "minecraft:stripe_right"
+                                },
+                                {
+                                    "color": "light_blue",
+                                    "pattern": "minecraft:border"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "banner_right_first": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["minecraft:white_banner"],
+                        "components": {
+                            "banner_patterns": [
+                                {
+                                    "color": "pink",
+                                    "pattern": "minecraft:stripe_right"
+                                },
+                                {
+                                    "color": "pink",
+                                    "pattern": "minecraft:stripe_left"
+                                },
+                                {
+                                    "color": "light_blue",
+                                    "pattern": "minecraft:border"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [["banner_left_first", "banner_right_first"]]
+}
